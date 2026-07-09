@@ -4,6 +4,7 @@ import { FeaturedWork } from "@/components/FeaturedWork";
 import { PortfolioGallery } from "@/components/PortfolioGallery";
 import { Services } from "@/components/Services";
 import { Experience } from "@/components/Experience";
+import { QuoteCalculator } from "@/components/QuoteCalculator";
 import { ContactCTA } from "@/components/ContactCTA";
 import { siteConfig } from "@/lib/site";
 
@@ -23,6 +24,7 @@ export default function Home() {
       <PortfolioGallery />
       <Services />
       <Experience />
+      <QuoteCalculator />
       <ContactCTA />
     </>
   );
